@@ -32,6 +32,7 @@ You need Excel on a computer, Windows or Mac. The phone app is too small for thi
 | Checks | Where you record wrong prices. It tells you if a correction is right |
 | Workings | Averages and changes over 12 months |
 | Dashboard | The page your manager will see |
+| My question | Where you ask and answer your own question |
 
 **Yellow cells are yours to fill in.** White cells are done for you.
 
