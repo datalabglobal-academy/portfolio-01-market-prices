@@ -17,18 +17,19 @@ You have two years of prices from shops and markets in four areas: Banjul, Brika
 1. Click **`market_prices.xlsx`** in the list of files above.
 2. Click the **download** button (the arrow pointing down) at the top right of the page that opens.
 3. Open the file in Excel. If a yellow bar appears at the top, click **Enable Editing**.
-4. Begin with the sheet called **Read me**.
+4. Begin with the sheet called **Read me**, then follow the sheet called **Steps**.
 
-You need Excel on a computer, Windows or Mac. The phone app is too small for this project.
+You need Excel on a computer, Windows or Mac. The phone app is too small for this project. Plan to do it in several sittings.
 
 ## What is in the workbook
 
 | Sheet | What it is for |
 | --- | --- |
-| Read me | Your tasks, step by step |
+| Read me | What the data are, and your ten tasks |
+| Steps | How to do each task, and what you should see |
 | Prices | The prices, one row for each outlet and month |
 | Items | The 36 items, with units and groups |
-| Checks | Where you record problems with the data |
+| Checks | Where you record wrong prices. It tells you if a correction is right |
 | Workings | Averages and changes over 12 months |
 | Dashboard | The page your manager will see |
 
